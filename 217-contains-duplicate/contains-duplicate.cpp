@@ -5,12 +5,11 @@ public:
         unordered_map<int,int>mp;
 
         for(auto x:nums){
-            mp[x]++;
+         if(mp.find(x)!=mp.end())return true;
+         else mp[x]++;
         }
 
-        for(auto val:mp){
-            if(val.second!=1)return true;
-        }
+        
         return false;
     }
 };
